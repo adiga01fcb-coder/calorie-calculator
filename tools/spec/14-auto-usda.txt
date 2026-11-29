@@ -599,3 +599,103 @@ blyuda|Лазанья овощная (замороженная)||100|1 порц�
 fastfood|Мороженое мягкое ванильное в рожке||100|1 порция|U:Fast foods, vanilla, light, soft-serve ice cream, with cone
 # fdc_id 168574, NDB 11973, добавлено 2026-11-28
 ovoshi|Бобы фава в стручке (сырые)||100|1 порция|U:Beans, fava, in pod, raw
+# fdc_id 169103, NDB 9216, добавлено 2026-11-29
+frukty|Цедра апельсина||100|1 порция|U:Orange peel, raw
+# fdc_id 171051, NDB 5010, добавлено 2026-11-29
+myaso|Курица с кожей тушёная||100|1 порция|U:Chicken, broilers or fryers, meat and skin, cooked, stewed
+# fdc_id 173676, NDB 15054, добавлено 2026-11-29
+ryba|Морской чёрт (сырой)||100|1 порция|U:Fish, monkfish, raw
+# fdc_id 170905, NDB 1294, добавлено 2026-11-29
+moloko|Йогурт греческий фруктовый из цельного молока||100|1 порция|U:Yogurt, Greek, fruit, whole milk
+# fdc_id 175205, NDB 16052, добавлено 2026-11-29
+krupy|Бобы фава (сухие)||100|1 порция|U:Broadbeans (fava beans), mature seeds, raw
+# fdc_id 172751, NDB 18242, добавлено 2026-11-29
+hleb|Гренки (крутоны)||100|1 порция|U:Croutons, plain
+# fdc_id 170148, NDB 12012, добавлено 2026-11-29
+orehi|Семена конопли очищенные||100|1 порция|U:Seeds, hemp seed, hulled
+# fdc_id 171333, NDB 2036, добавлено 2026-11-29
+masla|Розмарин сушёный||100|1 порция|U:Spices, rosemary, dried
+# fdc_id 174974, NDB 18213, добавлено 2026-11-29
+sladkoe|Печенье вафельное ванильное||100|1 порция|U:Cookies, vanilla wafers, higher fat
+# fdc_id 174854, NDB 14150, добавлено 2026-11-29
+napitki|Газировка апельсиновая||100|1 порция|U:Beverages, carbonated, orange
+# fdc_id 173333, NDB 22910, добавлено 2026-11-29
+blyuda|Лазанья с сыром (замороженная)||100|1 порция|U:Lasagna, cheese, frozen, prepared
+# fdc_id 167576, NDB 19096, добавлено 2026-11-29
+fastfood|Мороженое мягкое ванильное лёгкое||100|1 порция|U:Ice creams, vanilla, light, soft-serve
+# fdc_id 168575, NDB 11974, добавлено 2026-11-29
+ovoshi|Виноградные листья свежие||100|1 порция|U:Grape leaves, raw
+# fdc_id 169106, NDB 9219, добавлено 2026-11-29
+frukty|Мандарины консервированные в соку||100|1 порция|U:Tangerines, (mandarin oranges), canned, juice pack
+# fdc_id 171448, NDB 5007, добавлено 2026-11-29
+myaso|Курица в кляре жареная (всё мясо)||100|1 порция|U:Chicken, broilers or fryers, meat and skin, cooked, fried, batter
+# fdc_id 173682, NDB 15068, добавлено 2026-11-29
+ryba|Помпано (сырой)||100|1 порция|U:Fish, pompano, florida, raw
+# fdc_id 171240, NDB 1021, добавлено 2026-11-29
+moloko|Сыр брюност (гьетост)||100|1 порция|U:Cheese, gjetost
+# fdc_id 170682, NDB 20001, добавлено 2026-11-29
+krupy|Амарант (зерно)||100|1 порция|U:Amaranth grain, uncooked
+# fdc_id 172752, NDB 18243, добавлено 2026-11-29
+hleb|Гренки с приправами||100|1 порция|U:Croutons, seasoned
+# fdc_id 170149, NDB 12013, добавлено 2026-11-29
+orehi|Семена лотоса сушёные||100|1 порция|U:Seeds, lotus seeds, dried
+# fdc_id 172231, NDB 2043, добавлено 2026-11-29
+masla|Куркума молотая||100|1 порция|U:Spices, turmeric, ground
+# fdc_id 172737, NDB 18210, добавлено 2026-11-29
+sladkoe|Печенье сэндвич ванильное||100|1 порция|U:Cookies, vanilla sandwich with creme filling
+# fdc_id 173203, NDB 14142, добавлено 2026-11-29
+napitki|Газировка виноградная||100|1 порция|U:Beverages, carbonated, grape soda
+# fdc_id 168081, NDB 36621, добавлено 2026-11-29
+blyuda|Курица в кисло-сладком соусе (по-китайски)||100|1 порция|U:Restaurant, Chinese, sweet and sour chicken
+# fdc_id 172031, NDB 21009, добавлено 2026-11-29
+fastfood|Бискит (булочка) с колбасой||100|1 порция|U:Fast foods, biscuit, with sausage
+# fdc_id 168576, NDB 11979, добавлено 2026-11-29
+ovoshi|Перец халапеньо||100|1 порция|U:Peppers, jalapeno, raw
+# fdc_id 169130, NDB 9277, добавлено 2026-11-29
+frukty|Плантан жёлтый (сырой)||100|1 порция|U:Plantains, yellow, raw
+# fdc_id 171452, NDB 5015, добавлено 2026-11-29
+myaso|Кожа куриная (сырая)||100|1 порция|U:Chicken, broilers or fryers, skin only, raw
+# fdc_id 173685, NDB 15075, добавлено 2026-11-29
+ryba|Угольная рыба копчёная||100|1 порция|U:Fish, sablefish, smoked
+# fdc_id 171242, NDB 1023, добавлено 2026-11-29
+moloko|Сыр грюйер||100|1 порция|U:Cheese, gruyere
+# fdc_id 170683, NDB 20002, добавлено 2026-11-29
+krupy|Амарант варёный||100|1 порция|U:Amaranth grain, cooked
+# fdc_id 175033, NDB 18355, добавлено 2026-11-29
+hleb|Булочка сладкая с сыром||100|1 порция|U:Sweet rolls, cheese
+# fdc_id 170151, NDB 12024, добавлено 2026-11-29
+orehi|Кунжут жареный||100|1 порция|U:Seeds, sesame seeds, whole, roasted and toasted
+# fdc_id 172238, NDB 2054, добавлено 2026-11-29
+masla|Каперсы консервированные||100|1 порция|U:Capers, canned
+# fdc_id 172714, NDB 18157, добавлено 2026-11-29
+sladkoe|Печенье шоколадное||100|1 порция|U:Cookies, chocolate wafers
+# fdc_id 171871, NDB 14157, добавлено 2026-11-29
+napitki|Рутбир (корневое пиво)||100|1 порция|U:Beverages, carbonated, root beer
+# fdc_id 168087, NDB 36633, добавлено 2026-11-29
+blyuda|Курица в кунжуте (по-китайски)||100|1 порция|U:Restaurant, Chinese, sesame chicken
+# fdc_id 172755, NDB 18246, добавлено 2026-11-29
+fastfood|Даниш фруктовый (слойка)||100|1 порция|U:Danish pastry, fruit, enriched (includes apple, cinnamon, raisin, lemon, raspberry, strawberry)
+# fdc_id 168577, NDB 11980, добавлено 2026-11-29
+ovoshi|Перец чили зелёный консервированный||100|1 порция|U:Peppers, chili, green, canned
+# fdc_id 169908, NDB 9174, добавлено 2026-11-29
+frukty|Мушмула японская (локва)||100|1 порция|U:Loquats, raw
+# fdc_id 172400, NDB 5123, добавлено 2026-11-29
+myaso|Курица суповая (сырая)||100|1 порция|U:Chicken, stewing, meat and skin, raw
+# fdc_id 173688, NDB 15078, добавлено 2026-11-29
+ryba|Чавыча (сырая)||100|1 порция|U:Fish, salmon, chinook, raw
+# fdc_id 171243, NDB 1024, добавлено 2026-11-29
+moloko|Сыр лимбургский||100|1 порция|U:Cheese, limburger
+# fdc_id 170283, NDB 20004, добавлено 2026-11-29
+krupy|Ячмень шелушёный (сухой)||100|1 порция|U:Barley, hulled
+# fdc_id 174081, NDB 28295, добавлено 2026-11-29
+hleb|Тортилья цельнозерновая||100|1 порция|U:Tortillas, ready-to-bake or -fry, whole wheat
+# fdc_id 170155, NDB 12040, добавлено 2026-11-29
+orehi|Паста из семечек подсолнечника||100|1 порция|U:Seeds, sunflower seed butter, without salt
+# fdc_id 172239, NDB 2066, добавлено 2026-11-29
+masla|Мята сушёная||100|1 порция|U:Spearmint, dried
+# fdc_id 172808, NDB 18378, добавлено 2026-11-29
+sladkoe|Печенье с шоколадом домашнее||100|1 порция|U:Cookies, chocolate chip, prepared from recipe, made with butter
+# fdc_id 174842, NDB 14121, добавлено 2026-11-29
+napitki|Содовая (газированная вода)||100|1 порция|U:Beverages, carbonated, club soda
+# fdc_id 168083, NDB 36623, добавлено 2026-11-29
+blyuda|Чоу мейн с курицей||100|1 порция|U:Restaurant, Chinese, chicken chow mein
