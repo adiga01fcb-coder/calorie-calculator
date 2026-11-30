@@ -699,3 +699,103 @@ sladkoe|Печенье с шоколадом домашнее||100|1 порци�
 napitki|Содовая (газированная вода)||100|1 порция|U:Beverages, carbonated, club soda
 # fdc_id 168083, NDB 36623, добавлено 2026-11-29
 blyuda|Чоу мейн с курицей||100|1 порция|U:Restaurant, Chinese, chicken chow mein
+# fdc_id 172035, NDB 21024, добавлено 2026-11-30
+fastfood|Френч-тост палочки||100|1 порция|U:Fast foods, french toast sticks
+# fdc_id 168583, NDB 11990, добавлено 2026-11-30
+ovoshi|Васаби (корень)||100|1 порция|U:Wasabi, root, raw
+# fdc_id 171686, NDB 9001, добавлено 2026-11-30
+frukty|Ацерола||100|1 порция|U:Acerola, (west indian cherry), raw
+# fdc_id 172403, NDB 5126, добавлено 2026-11-30
+myaso|Курица суповая тушёная||100|1 порция|U:Chicken, stewing, meat only, cooked, stewed
+# fdc_id 173696, NDB 15094, добавлено 2026-11-30
+ryba|Шэд (американская алоза, сырая)||100|1 порция|U:Fish, shad, american, raw
+# fdc_id 171245, NDB 1030, добавлено 2026-11-30
+moloko|Сыр мюнстер||100|1 порция|U:Cheese, muenster
+# fdc_id 170685, NDB 20009, добавлено 2026-11-30
+krupy|Гречка обжаренная (крупа)||100|1 порция|U:Buckwheat groats, roasted, dry
+# fdc_id 174998, NDB 18269, добавлено 2026-11-30
+hleb|Французские тосты домашние||100|1 порция|U:French toast, prepared from recipe, made with low fat (2%) milk
+# fdc_id 170160, NDB 12071, добавлено 2026-11-30
+orehi|Миндальная паста (марципан-основа)||100|1 порция|U:Nuts, almond paste
+# fdc_id 173470, NDB 2049, добавлено 2026-11-30
+masla|Тимьян свежий||100|1 порция|U:Thyme, fresh
+# fdc_id 174955, NDB 18165, добавлено 2026-11-30
+sladkoe|Печенье с шоколадной крошкой домашнее (на маргарине)||100|1 порция|U:Cookies, chocolate chip, prepared from recipe, made with margarine
+# fdc_id 173217, NDB 14293, добавлено 2026-11-30
+napitki|Лимонад домашний (из концентрата)||100|1 порция|U:Lemonade, frozen concentrate, white, prepared with water
+# fdc_id 167668, NDB 36602, добавлено 2026-11-30
+blyuda|Рис жареный (китайский)||100|1 порция|U:Restaurant, Chinese, fried rice, without meat
+# fdc_id 170763, NDB 21486, добавлено 2026-11-30
+fastfood|Тако мягкое с говядиной и сыром||100|1 порция|U:Fast foods, taco with beef, cheese and lettuce, soft
+# fdc_id 169205, NDB 11007, добавлено 2026-11-30
+ovoshi|Артишок (сырой)||100|1 порция|U:Artichokes, (globe or french), raw
+# fdc_id 171689, NDB 9004, добавлено 2026-11-30
+frukty|Яблоко без кожуры||100|1 порция|U:Apples, raw, without skin
+# fdc_id 171061, NDB 5028, добавлено 2026-11-30
+myaso|Куриная печень тушёная||100|1 порция|U:Chicken, liver, all classes, cooked, simmered
+# fdc_id 173697, NDB 15095, добавлено 2026-11-30
+ryba|Акула (сырая)||100|1 порция|U:Fish, shark, mixed species, raw
+# fdc_id 171246, NDB 1031, добавлено 2026-11-30
+moloko|Сыр нёшатель||100|1 порция|U:Cheese, neufchatel
+# fdc_id 170286, NDB 20008, добавлено 2026-11-30
+krupy|Гречка зерно (необжаренная)||100|1 порция|U:Buckwheat
+# fdc_id 175002, NDB 18279, добавлено 2026-11-30
+hleb|Маффин кукурузный||100|1 порция|U:Muffins, corn, commercially prepared
+# fdc_id 170162, NDB 12087, добавлено 2026-11-30
+orehi|Кешью сырые||100|1 порция|U:Nuts, cashew nuts, raw
+# fdc_id 173471, NDB 2050, добавлено 2026-11-30
+masla|Ванильный экстракт||100|1 порция|U:Vanilla extract
+# fdc_id 174964, NDB 18189, добавлено 2026-11-30
+sladkoe|Печенье с арахисовой пастой домашнее||100|1 порция|U:Cookies, peanut butter, prepared from recipe
+# fdc_id 171914, NDB 14264, добавлено 2026-11-30
+napitki|Напиток фруктовый (пунш)||100|1 порция|U:Beverages, fruit punch drink, without added nutrients, canned
+# fdc_id 168072, NDB 36603, добавлено 2026-11-30
+blyuda|Говядина с овощами (по-китайски)||100|1 порция|U:Restaurant, Chinese, beef and vegetables
+# fdc_id 170301, NDB 21129, добавлено 2026-11-30
+fastfood|Хашпаппи (кукурузные шарики)||100|1 порция|U:Fast foods, hush puppies
+# fdc_id 169207, NDB 11015, добавлено 2026-11-30
+ovoshi|Спаржа консервированная||100|1 порция|U:Asparagus, canned, drained solids
+# fdc_id 171696, NDB 9020, добавлено 2026-11-30
+frukty|Яблочное пюре с сахаром||100|1 порция|U:Applesauce, canned, sweetened, without salt
+# fdc_id 171059, NDB 5026, добавлено 2026-11-30
+myaso|Куриные сердечки тушёные||100|1 порция|U:Chicken, heart, all classes, cooked, simmered
+# fdc_id 173698, NDB 15101, добавлено 2026-11-30
+ryba|Луциан (снэппер, сырой)||100|1 порция|U:Fish, snapper, mixed species, raw
+# fdc_id 171247, NDB 1032, добавлено 2026-11-30
+moloko|Пармезан тёртый||100|1 порция|U:Cheese, parmesan, grated
+# fdc_id 169697, NDB 20020, добавлено 2026-11-30
+krupy|Кукурузная мука цельная жёлтая||100|1 порция|U:Cornmeal, whole-grain, yellow
+# fdc_id 172769, NDB 18283, добавлено 2026-11-30
+hleb|Маффин с отрубями||100|1 порция|U:Muffins, oat bran
+# fdc_id 170164, NDB 12093, добавлено 2026-11-30
+orehi|Каштаны китайские (сырые)||100|1 порция|U:Nuts, chestnuts, chinese, raw
+# fdc_id 173473, NDB 2063, добавлено 2026-11-30
+masla|Розмарин свежий||100|1 порция|U:Rosemary, fresh
+# fdc_id 174949, NDB 18154, добавлено 2026-11-30
+sladkoe|Брауни домашний||100|1 порция|U:Cookies, brownies, prepared from recipe
+# fdc_id 174140, NDB 14238, добавлено 2026-11-30
+napitki|Напиток клюквенный (коктейль)||100|1 порция|U:Beverages, cranberry-apple juice drink, bottled
+# fdc_id 167676, NDB 36619, добавлено 2026-11-30
+blyuda|Курица гунбао||100|1 порция|U:Restaurant, Chinese, kung pao chicken
+# fdc_id 173294, NDB 21301, добавлено 2026-11-30
+fastfood|Пицца с сыром (сетевая, тонкое тесто)||100|1 порция|U:Fast Food, Pizza Chain, 14" pizza, cheese topping, thin crust
+# fdc_id 169210, NDB 11026, добавлено 2026-11-30
+ovoshi|Побеги бамбука (сырые)||100|1 порция|U:Bamboo shoots, raw
+# fdc_id 171710, NDB 9048, добавлено 2026-11-30
+frukty|Ежевика замороженная без сахара||100|1 порция|U:Blackberries, frozen, unsweetened
+# fdc_id 171457, NDB 5024, добавлено 2026-11-30
+myaso|Куриные желудки тушёные||100|1 порция|U:Chicken, gizzard, all classes, cooked, simmered
+# fdc_id 173701, NDB 15104, добавлено 2026-11-30
+ryba|Осётр (сырой)||100|1 порция|U:Fish, sturgeon, mixed species, raw
+# fdc_id 171248, NDB 1037, добавлено 2026-11-30
+moloko|Рикотта из частично обезжиренного молока||100|1 порция|U:Cheese, ricotta, part skim milk
+# fdc_id 168929, NDB 20422, добавлено 2026-11-30
+krupy|Кукурузная мука обезжиренная жёлтая||100|1 порция|U:Cornmeal, degermed, unenriched, yellow
+# fdc_id 172764, NDB 18273, добавлено 2026-11-30
+hleb|Маффин обычный (домашний)||100|1 порция|U:Muffins, plain, prepared from recipe, made with low fat (2%) milk
+# fdc_id 170168, NDB 12101, добавлено 2026-11-30
+orehi|Каштаны европейские варёные||100|1 порция|U:Nuts, chestnuts, european, boiled and steamed
+# fdc_id 173474, NDB 2064, добавлено 2026-11-30
+masla|Мята перечная свежая||100|1 порция|U:Peppermint, fresh
+# fdc_id 174986, NDB 18237, добавлено 2026-11-30
+sladkoe|Заварное тесто (шу), выпеченное||100|1 порция|U:Cream puff shell, prepared from recipe
