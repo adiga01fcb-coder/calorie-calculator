@@ -799,3 +799,103 @@ orehi|Каштаны европейские варёные||100|1 порция|U
 masla|Мята перечная свежая||100|1 порция|U:Peppermint, fresh
 # fdc_id 174986, NDB 18237, добавлено 2026-11-30
 sladkoe|Заварное тесто (шу), выпеченное||100|1 порция|U:Cream puff shell, prepared from recipe
+# fdc_id 171916, NDB 14277, добавлено 2026-12-01
+napitki|Напиток виноградный||100|1 порция|U:Beverages, grape drink, canned
+# fdc_id 167677, NDB 36625, добавлено 2026-12-01
+blyuda|Лапша ло-мейн с овощами||100|1 порция|U:Restaurant, Chinese, vegetable lo mein, without meat
+# fdc_id 173293, NDB 21300, добавлено 2026-12-01
+fastfood|Пицца с сыром (сетевая, толстое тесто)||100|1 порция|U:Fast Food, Pizza Chain, 14" pizza, cheese topping, thick crust
+# fdc_id 169219, NDB 11190, добавлено 2026-12-01
+ovoshi|Валерианелла (салат корн)||100|1 порция|U:Cornsalad, raw
+# fdc_id 171714, NDB 9059, добавлено 2026-12-01
+frukty|Хлебное дерево (плод)||100|1 порция|U:Breadfruit, raw
+# fdc_id 171099, NDB 5277, добавлено 2026-12-01
+myaso|Курица консервированная||100|1 порция|U:Chicken, canned, meat only, with broth
+# fdc_id 173703, NDB 15110, добавлено 2026-12-01
+ryba|Рыба-меч (сырая)||100|1 порция|U:Fish, swordfish, raw
+# fdc_id 171249, NDB 1038, добавлено 2026-12-01
+moloko|Сыр романо||100|1 порция|U:Cheese, romano
+# fdc_id 169747, NDB 20142, добавлено 2026-12-01
+krupy|Тефф (сухой)||100|1 порция|U:Teff, uncooked
+# fdc_id 172670, NDB 18016, добавлено 2026-12-01
+hleb|Печенье-бисквит (сконы)||100|1 порция|U:Biscuits, plain or buttermilk, prepared from recipe
+# fdc_id 170172, NDB 12117, добавлено 2026-12-01
+orehi|Кокосовое молоко (сырое)||100|1 порция|U:Nuts, coconut milk, raw (liquid expressed from grated meat and water)
+# fdc_id 173475, NDB 2065, добавлено 2026-12-01
+masla|Мята колосовая свежая||100|1 порция|U:Spearmint, fresh
+# fdc_id 172738, NDB 18211, добавлено 2026-12-01
+sladkoe|Тесто слоёное выпеченное||100|1 порция|U:Puff pastry, frozen, ready-to-bake, baked
+# fdc_id 174122, NDB 14192, добавлено 2026-12-01
+napitki|Какао-порошок для напитка (с сахаром)||100|1 порция|U:Beverages, Cocoa mix, powder
+# fdc_id 172104, NDB 22954, добавлено 2026-12-01
+blyuda|Яичные роллы (спринг-роллы)||100|1 порция|U:Egg rolls, chicken, refrigerated, heated
+# fdc_id 170367, NDB 21484, добавлено 2026-12-01
+fastfood|Пицца с колбасой (сетевая)||100|1 порция|U:Fast Food, Pizza Chain, 14" pizza, sausage topping, regular crust
+# fdc_id 169225, NDB 11206, добавлено 2026-12-01
+ovoshi|Огурец очищенный||100|1 порция|U:Cucumber, peeled, raw
+# fdc_id 171715, NDB 9060, добавлено 2026-12-01
+frukty|Карамбола||100|1 порция|U:Carambola, (starfruit), raw
+# fdc_id 171507, NDB 5307, добавлено 2026-12-01
+myaso|Корнуэльская курица (сырая)||100|1 порция|U:Chicken, cornish game hens, meat and skin, raw
+# fdc_id 173704, NDB 15111, добавлено 2026-12-01
+ryba|Рыба-меч запечённая||100|1 порция|U:Fish, swordfish, cooked, dry heat
+# fdc_id 171250, NDB 1039, добавлено 2026-12-01
+moloko|Сыр рокфор||100|1 порция|U:Cheese, roquefort
+# fdc_id 168918, NDB 20143, добавлено 2026-12-01
+krupy|Тефф варёный||100|1 порция|U:Teff, cooked
+# fdc_id 172757, NDB 18254, добавлено 2026-12-01
+hleb|Пончик дрожжевой с кремом||100|1 порция|U:Doughnuts, yeast-leavened, with creme filling
+# fdc_id 170173, NDB 12118, добавлено 2026-12-01
+orehi|Кокосовое молоко консервированное||100|1 порция|U:Nuts, coconut milk, canned (liquid expressed from grated meat and water)
+# fdc_id 174542, NDB 6264, добавлено 2026-12-01
+masla|Соус бешамель (белый, домашний)||100|1 порция|U:Sauce, white, thin, prepared-from-recipe, with butter
+# fdc_id 170272, NDB 19903, добавлено 2026-12-01
+sladkoe|Шоколад тёмный 60–69%||100|1 порция|U:Chocolate, dark, 60-69% cacao solids
+# fdc_id 174832, NDB 14091, добавлено 2026-12-01
+napitki|Миндальное молоко без сахара||100|1 порция|U:Beverages, almond milk, unsweetened, shelf stable
+# fdc_id 169779, NDB 32025, добавлено 2026-12-01
+blyuda|Пельмени китайские (вонтоны)||100|1 порция|U:Dumpling, potato- or cheese-filled, frozen
+# fdc_id 173296, NDB 21303, добавлено 2026-12-01
+fastfood|Пицца с пепперони (сетевая, толстое тесто)||100|1 порция|U:Fast Food, Pizza Chain, 14" pizza, pepperoni topping, thick crust
+# fdc_id 169226, NDB 11207, добавлено 2026-12-01
+ovoshi|Листья одуванчика||100|1 порция|U:Dandelion greens, raw
+# fdc_id 171721, NDB 9077, добавлено 2026-12-01
+frukty|Ранетки (райские яблочки)||100|1 порция|U:Crabapples, raw
+# fdc_id 171107, NDB 5308, добавлено 2026-12-01
+myaso|Корнуэльская курица запечённая||100|1 порция|U:Chicken, cornish game hens, meat and skin, cooked, roasted
+# fdc_id 173710, NDB 15129, добавлено 2026-12-01
+ryba|Тюрбо (калкан, сырой)||100|1 порция|U:Fish, turbot, european, raw
+# fdc_id 171255, NDB 1049, добавлено 2026-12-01
+moloko|Сливки 10–12% (половина на половину)||100|1 порция|U:Cream, fluid, half and half
+# fdc_id 172023, NDB 20647, добавлено 2026-12-01
+krupy|Мука пшённая||100|1 порция|U:Millet flour
+# fdc_id 172759, NDB 18256, добавлено 2026-12-01
+hleb|Пончик дрожжевой с джемом||100|1 порция|U:Doughnuts, yeast-leavened, with jelly filling
+# fdc_id 170175, NDB 12128, добавлено 2026-12-01
+orehi|Орех гинкго сушёный||100|1 порция|U:Nuts, ginkgo nuts, dried
+# fdc_id 174524, NDB 6164, добавлено 2026-12-01
+masla|Соус сальса||100|1 порция|U:Sauce, salsa, ready-to-serve
+# fdc_id 167568, NDB 19078, добавлено 2026-12-01
+sladkoe|Шоколад для выпечки (без сахара)||100|1 порция|U:Baking chocolate, unsweetened, squares
+# fdc_id 171942, NDB 14639, добавлено 2026-12-01
+napitki|Рисовое молоко||100|1 порция|U:Beverages, rice milk, unsweetened
+# fdc_id 169850, NDB 36041, добавлено 2026-12-01
+blyuda|Лазанья с мясом (ресторанная)||100|1 порция|U:Restaurant, Italian, lasagna with meat
+# fdc_id 169236, NDB 11226, добавлено 2026-12-01
+ovoshi|Топинамбур||100|1 порция|U:Jerusalem-artichokes, raw
+# fdc_id 171727, NDB 9088, добавлено 2026-12-01
+frukty|Бузина чёрная (ягоды)||100|1 порция|U:Elderberries, raw
+# fdc_id 173646, NDB 5136, добавлено 2026-12-01
+myaso|Каплун запечённый||100|1 порция|U:Chicken, capons, meat and skin, cooked, roasted
+# fdc_id 173711, NDB 15130, добавлено 2026-12-01
+ryba|Сиг (сырой)||100|1 порция|U:Fish, whitefish, mixed species, raw
+# fdc_id 169756, NDB 20444, добавлено 2026-12-01
+krupy|Рис белый длиннозёрный (сухой)||100|1 порция|U:Rice, white, long-grain, regular, raw, unenriched
+# fdc_id 174993, NDB 18251, добавлено 2026-12-01
+hleb|Пончик шоколадный глазированный||100|1 порция|U:Doughnuts, cake-type, chocolate, sugared or glazed
+# fdc_id 170184, NDB 12151, добавлено 2026-12-01
+orehi|Фисташки сырые||100|1 порция|U:Nuts, pistachio nuts, raw
+# fdc_id 174543, NDB 6285, добавлено 2026-12-01
+masla|Соус сладкий чили (кисло-сладкий)||100|1 порция|U:Sauce, sweet and sour, prepared-from-recipe
+# fdc_id 167976, NDB 19080, добавлено 2026-12-01
+sladkoe|Шоколадные капли полусладкие||100|1 порция|U:Candies, semisweet chocolate
