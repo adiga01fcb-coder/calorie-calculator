@@ -1199,3 +1199,103 @@ sladkoe|Мармелад апельсиновый (джем)||100|1 порция
 napitki|Сок апельсиново-грейпфрутовый||100|1 порция|U:Orange-grapefruit juice, canned or bottled, unsweetened
 # fdc_id 169383, NDB 11951, добавлено 2026-12-04
 ovoshi|Перец болгарский жёлтый||100|1 порция|U:Peppers, sweet, yellow, raw
+# fdc_id 174483, NDB 5643, добавлено 2026-12-05
+myaso|Страус (вырезка, сырая)||100|1 порция|U:Ostrich, fan, raw
+# fdc_id 174211, NDB 15154, добавлено 2026-12-05
+ryba|Лангуст (сырой)||100|1 порция|U:Crustaceans, spiny lobster, mixed species, raw
+# fdc_id 172197, NDB 1156, добавлено 2026-12-05
+moloko|Сыр козий твёрдый||100|1 порция|U:Cheese, goat, hard type
+# fdc_id 168892, NDB 20078, добавлено 2026-12-05
+krupy|Зародыши пшеницы||100|1 порция|U:Wheat germ, crude
+# fdc_id 168588, NDB 12195, добавлено 2026-12-05
+orehi|Миндальное масло (паста)||100|1 порция|U:Nuts, almond butter, plain, without salt added
+# fdc_id 171414, NDB 4120, добавлено 2026-12-05
+masla|Заправка французская||100|1 порция|U:Salad dressing, french dressing, commercial, regular
+# fdc_id 168820, NDB 19304, добавлено 2026-12-05
+sladkoe|Патока (меласса)||100|1 порция|U:Molasses
+# fdc_id 168197, NDB 9443, добавлено 2026-12-05
+napitki|Сок яблочно-виноградный||100|1 порция|U:Juice, apple and grape blend, with added ascorbic acid
+# fdc_id 169384, NDB 11956, добавлено 2026-12-05
+ovoshi|Томаты вяленые в масле||100|1 порция|U:Tomatoes, sun-dried, packed in oil, drained
+# fdc_id 174476, NDB 5623, добавлено 2026-12-05
+myaso|Эму (вырезка, сырая)||100|1 порция|U:Emu, fan fillet, raw
+# fdc_id 174212, NDB 15155, добавлено 2026-12-05
+ryba|Морское ушко (сырое)||100|1 порция|U:Mollusks, abalone, mixed species, raw
+# fdc_id 172189, NDB 1138, добавлено 2026-12-05
+moloko|Яйцо утиное||100|1 порция|U:Egg, duck, whole, fresh, raw
+# fdc_id 169725, NDB 20087, добавлено 2026-12-05
+krupy|Пшеница пророщенная||100|1 порция|U:Wheat, sprouted
+# fdc_id 170558, NDB 12021, добавлено 2026-12-05
+orehi|Семена сафлора||100|1 порция|U:Seeds, safflower seed kernels, dried
+# fdc_id 173562, NDB 4539, добавлено 2026-12-05
+masla|Заправка с голубым сыром||100|1 порция|U:Salad dressing, blue or roquefort cheese dressing, commercial, regular
+# fdc_id 168837, NDB 19350, добавлено 2026-12-05
+sladkoe|Сироп кукурузный||100|1 порция|U:Syrups, corn, light
+# fdc_id 169385, NDB 11957, добавлено 2026-12-05
+ovoshi|Фенхель (луковица)||100|1 порция|U:Fennel, bulb, raw
+# fdc_id 173844, NDB 17145, добавлено 2026-12-05
+myaso|Антилопа запечённая||100|1 порция|U:Game meat, antelope, cooked, roasted
+# fdc_id 174214, NDB 15157, добавлено 2026-12-05
+ryba|Моллюски венерки (клэмы, сырые)||100|1 порция|U:Mollusks, clam, mixed species, raw
+# fdc_id 172190, NDB 1139, добавлено 2026-12-05
+moloko|Яйцо гусиное||100|1 порция|U:Egg, goose, whole, fresh, raw
+# fdc_id 168896, NDB 20083, добавлено 2026-12-05
+krupy|Мука пшеничная хлебопекарная||100|1 порция|U:Wheat flour, white, bread, enriched
+# fdc_id 171034, NDB 4686, добавлено 2026-12-05
+masla|Заправка медово-горчичная||100|1 порция|U:Salad dressing, honey mustard dressing, reduced calorie
+# fdc_id 168835, NDB 19348, добавлено 2026-12-05
+sladkoe|Сироп шоколадный||100|1 порция|U:Syrups, chocolate, fudge-type
+# fdc_id 169395, NDB 11977, добавлено 2026-12-05
+ovoshi|Перец серрано||100|1 порция|U:Peppers, serrano, raw
+# fdc_id 173845, NDB 17146, добавлено 2026-12-05
+myaso|Медвежатина (сырая)||100|1 порция|U:Game meat, bear, raw
+# fdc_id 174215, NDB 15163, добавлено 2026-12-05
+ryba|Каракатица (сырая)||100|1 порция|U:Mollusks, cuttlefish, mixed species, raw
+# fdc_id 172192, NDB 1141, добавлено 2026-12-05
+moloko|Яйцо индюшиное||100|1 порция|U:Egg, turkey, whole, fresh, raw
+# fdc_id 169723, NDB 20084, добавлено 2026-12-05
+krupy|Мука пшеничная для тортов||100|1 порция|U:Wheat flour, white, cake, enriched
+# fdc_id 171417, NDB 4135, добавлено 2026-12-05
+masla|Заправка винегрет (домашняя)||100|1 порция|U:Salad dressing, home recipe, vinegar and oil
+# fdc_id 169578, NDB 19129, добавлено 2026-12-05
+sladkoe|Сироп столовый (блинный)||100|1 порция|U:Syrups, table blends, pancake
+# fdc_id 169396, NDB 11978, добавлено 2026-12-05
+ovoshi|Перец анчо сушёный||100|1 порция|U:Peppers, ancho, dried
+# fdc_id 173847, NDB 17148, добавлено 2026-12-05
+myaso|Бизон, фарш (травяной откорм, жареный)||100|1 порция|U:Bison, ground, grass-fed, cooked
+# fdc_id 174219, NDB 15171, добавлено 2026-12-05
+ryba|Устрицы тихоокеанские (сырые)||100|1 порция|U:Mollusks, oyster, Pacific, raw
+# fdc_id 172186, NDB 1131, добавлено 2026-12-05
+moloko|Яйцо пашот||100|1 порция|U:Egg, whole, cooked, poached
+# fdc_id 168895, NDB 20082, добавлено 2026-12-05
+krupy|Мука пшеничная самоподнимающаяся||100|1 порция|U:Wheat flour, white, all-purpose, self-rising, enriched
+# fdc_id 171006, NDB 4016, добавлено 2026-12-05
+masla|Заправка кунжутная||100|1 порция|U:Salad dressing, sesame seed dressing, regular
+# fdc_id 168795, NDB 19226, добавлено 2026-12-05
+sladkoe|Глазурь шоколадная готовая||100|1 порция|U:Frostings, chocolate, creamy, ready-to-eat
+# fdc_id 169403, NDB 11993, добавлено 2026-12-05
+ovoshi|Грибы майтаке||100|1 порция|U:Mushrooms, maitake, raw
+# fdc_id 173851, NDB 17156, добавлено 2026-12-05
+myaso|Бизон постный (сырой)||100|1 порция|U:Game meat, bison, separable lean only, raw
+# fdc_id 174230, NDB 15190, добавлено 2026-12-05
+ryba|Налим запечённый||100|1 порция|U:Fish, burbot, cooked, dry heat
+# fdc_id 172187, NDB 1132, добавлено 2026-12-05
+moloko|Яичница-болтунья||100|1 порция|U:Egg, whole, cooked, scrambled
+# fdc_id 169739, NDB 20130, добавлено 2026-12-05
+krupy|Мука ячменная||100|1 порция|U:Barley flour or meal
+# fdc_id 171005, NDB 4015, добавлено 2026-12-05
+masla|Заправка русская||100|1 порция|U:Salad dressing, russian dressing
+# fdc_id 169620, NDB 19230, добавлено 2026-12-05
+sladkoe|Глазурь ванильная готовая||100|1 порция|U:Frostings, vanilla, creamy, ready-to-eat
+# fdc_id 169957, NDB 11043, добавлено 2026-12-05
+ovoshi|Ростки маша||100|1 порция|U:Mung beans, mature seeds, sprouted, raw
+# fdc_id 173853, NDB 17162, добавлено 2026-12-05
+myaso|Карибу (сырой)||100|1 порция|U:Game meat, caribou, raw
+# fdc_id 174240, NDB 15208, добавлено 2026-12-05
+ryba|Угольная рыба запечённая||100|1 порция|U:Fish, sablefish, cooked, dry heat
+# fdc_id 172188, NDB 1133, добавлено 2026-12-05
+moloko|Яичный порошок||100|1 порция|U:Egg, whole, dried
+# fdc_id 169741, NDB 20132, добавлено 2026-12-05
+krupy|Мука овсяная (частично обезжиренная)||100|1 порция|U:Oat flour, partially debranned
+# fdc_id 171010, NDB 4026, добавлено 2026-12-05
+masla|Майонез на соевом и сафлоровом масле||100|1 порция|U:Salad dressing, mayonnaise, soybean and safflower oil, with salt
